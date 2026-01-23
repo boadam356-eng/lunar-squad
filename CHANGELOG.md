@@ -4,3 +4,4 @@
 - 2026-01-22: configure hardhat network
 - 2026-01-23: fix royalty calculation
 - 2026-01-23: add metadata generation script
+- 2026-01-23: improve error handling in deploy script
