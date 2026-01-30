@@ -9,3 +9,4 @@
 - 2026-01-26: clean up unused imports
 - 2026-01-27: add tests for the allowlist
 - 2026-01-30: wire up wallet connect
+- 2026-01-30: refactor contract for gas efficiency
