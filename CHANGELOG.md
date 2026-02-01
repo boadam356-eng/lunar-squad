@@ -11,3 +11,4 @@
 - 2026-01-30: wire up wallet connect
 - 2026-01-30: refactor contract for gas efficiency
 - 2026-02-01: add security notes
+- 2026-02-01: add batch mint support
